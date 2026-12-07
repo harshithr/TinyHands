@@ -1,0 +1,13 @@
+[project]
+name = "tinyhands"
+version = "0.0.1"
+description = "A tiny, fast computer-use model: test bench first (v0)"
+requires-python = ">=3.12"
+dependencies = ["playwright>=1.50"]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

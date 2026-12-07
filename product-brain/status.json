@@ -1,0 +1,36 @@
+{
+  "features": [
+    {
+      "id": "signup-task",
+      "state": "planned",
+      "proof": null
+    },
+    {
+      "id": "settings-task",
+      "state": "planned",
+      "proof": null
+    },
+    {
+      "id": "reader",
+      "state": "planned",
+      "proof": null
+    },
+    {
+      "id": "scorer",
+      "state": "planned",
+      "proof": null
+    },
+    {
+      "id": "model-player",
+      "state": "planned",
+      "proof": null
+    },
+    {
+      "id": "reader-hardening",
+      "state": "planned",
+      "proof": null
+    }
+  ],
+  "states": "idea \u2192 planned \u2192 building \u2192 testing \u2192 done. A state changes only with proof (a passing test or a report).",
+  "updated": "2026-12-08"
+}
